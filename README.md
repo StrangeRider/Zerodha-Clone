@@ -1,6 +1,14 @@
-# Zerodha Clone – Full Stack Trading Platform  
+# Zerodha Clone – Full Stack Trading Platform 
+
 
 The **Zerodha Clone** is a full-stack web application inspired by the popular trading platform **Zerodha Kite**. It replicates essential features such as user authentication, live market updates, portfolio tracking, and stock chart visualization. This project focuses on **modern UI/UX**, **secure backend integration**, and **real-time data handling**, making it a perfect project for learning **MERN Stack** and **FinTech system design**.
+
+---
+
+---
+
+## 🔗 Live Demo
+Check out the live application here: [Zerodha Dashboard](https://zerodha-dashboard-j9me.vercel.app/)
 
 ---
 
@@ -113,6 +121,6 @@ This project is licensed under the **MIT License** – free for educational and 
 
 ---
 
-### 🧑‍💻 Developed by: **Veerendra Kumar**  
+### 🧑‍💻 Developed by: **Kumar Shaurya**  
 _Computer Science Engineering (Cybersecurity) | B.Tech_  
 **Zerodha Clone – Learn Stock Trading Through Code**
