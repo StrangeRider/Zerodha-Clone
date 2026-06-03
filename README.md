@@ -5,8 +5,6 @@ The **Zerodha Clone** is a full-stack web application inspired by the popular tr
 
 ---
 
----
-
 ## 🔗 Live Demo
 Check out the live application here: [Zerodha Dashboard](https://zerodha-dashboard-j9me.vercel.app/)
 
@@ -42,19 +40,10 @@ Check out the live application here: [Zerodha Dashboard](https://zerodha-dashboa
    - RESTful APIs for authentication, portfolio management, and stock data fetch.  
    - Validates all requests using middleware.  
 3. **Database (MongoDB):**  
-   - Stores user profiles, transactions, and portfolio data.  
-4. **External APIs:**  
-   - Fetches real-time stock market data for visualization and updates.  
+   - Stores user profiles, transactions, and portfolio data.    
 
 ---
 
-## 🔒 Authentication & Security
-- JWT-based authentication and session management.  
-- Passwords hashed using bcrypt.  
-- Secure API endpoints with proper validation.  
-- CORS enabled for safe communication between frontend and backend.  
-
----
 
 ## 📊 Key Modules
 - **Login / Signup Page** – User registration and login system.  
@@ -68,7 +57,7 @@ Check out the live application here: [Zerodha Dashboard](https://zerodha-dashboa
 ## 🛠️ Installation & Setup
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/zerodha-clone.git
+git clone https://github.com/<your-username>/Zerodha-Clone.git
 
 # Navigate to the project directory
 cd zerodha-clone
@@ -96,9 +85,6 @@ npm start
 ### 📈 Live Charts  
 ![Live Charts](https://github.com/<your-username>/zerodha-clone/blob/main/screenshots/chart.png)  
 
-### 🔐 Login Page  
-![Login Page](https://github.com/<your-username>/zerodha-clone/blob/main/screenshots/login.png)  
-
 ---
 
 ## 🌐 Future Enhancements
@@ -122,5 +108,6 @@ This project is licensed under the **MIT License** – free for educational and 
 ---
 
 ### 🧑‍💻 Developed by: **Kumar Shaurya**  
-_Computer Science Engineering (Cybersecurity) | B.Tech_  
+Btech/Computer Science Engineering(Artificial Intelligence & Machine Learning).
+
 **Zerodha Clone – Learn Stock Trading Through Code**
